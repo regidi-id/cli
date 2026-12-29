@@ -1,0 +1,44 @@
+{
+  "name": "@regidi-id/cli",
+  "version": "0.1.0-rc.3",
+  "private": false,
+  "type": "module",
+  "bin": {
+    "regidi": "./regidi.mjs"
+  },
+  "engines": {
+    "node": "^22.14.0 || >=24"
+  },
+  "files": [
+    "regidi.mjs",
+    "better-auth.mjs",
+    "authjs.mjs",
+    "oidc.mjs",
+    "COPYRIGHT",
+    "SECURITY.md",
+    "CONTRIBUTING.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "dependencies": {
+    "@regidi-id/sdk": "0.1.0-rc.3"
+  },
+  "scripts": {
+    "build": "node --check regidi.mjs && node --check authjs.mjs && node --check better-auth.mjs && node --check oidc.mjs"
+  },
+  "author": "Rounver Corp.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/regidi-id/cli.git"
+  },
+  "homepage": "https://github.com/regidi-id/cli",
+  "bugs": {
+    "url": "https://github.com/regidi-id/cli/issues"
+  },
+  "publishConfig": {
+    "access": "public",
+    "tag": "next",
+    "registry": "https://registry.npmjs.org/"
+  }
+}
